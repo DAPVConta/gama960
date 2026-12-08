@@ -48,6 +48,10 @@
 .split__inner { display: flex; flex-direction: column; gap: 20px; max-width: 520px; width: 100%; }
 .split__inner .btn { align-self: flex-start; margin-top: 6px; }
 
+/* ---------- Testimonials: rows of three, the last row centered ---------- */
+.testimonials__list { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; }
+.testimonials__list > li { flex: 0 1 calc((100% - 56px) / 3); }
+
 /* ---------- Professor ---------- */
 .professor__grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(48px, 7vw, 112px); align-items: center; }
 .professor__media { margin-right: 24px; }

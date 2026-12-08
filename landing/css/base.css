@@ -265,6 +265,20 @@ ul.stats { position: relative; z-index: 2; display: grid; grid-template-columns:
 .proof__quote figcaption { margin-top: 16px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
 .proof__panel .fine { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid var(--hair-navy); }
 
+/* ---------- Testimonials ---------- */
+.testimonial { display: flex; flex-direction: column; gap: 16px; height: 100%; padding: 28px 28px 24px; border-radius: var(--radius-lg); background: var(--white); border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: var(--shadow-card); }
+.testimonial__mark { width: 32px; height: 32px; color: var(--gold); }
+.testimonial__result { display: flex; flex-direction: column; gap: 6px; }
+.testimonial__result span { display: flex; align-items: center; gap: 0.15em; font: 400 2.6rem/1 var(--font-display); letter-spacing: -0.01em; color: var(--navy-muted); }
+.testimonial__result span .icon { width: 0.45em; height: 0.45em; color: var(--gold-ink); stroke-width: 1.5; margin: 0 0.1em; }
+.testimonial__result b { font-weight: 400; background: var(--gold-text-on-white); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.testimonial__result small { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-ink); }
+.testimonial blockquote p { font-size: 0.95rem; line-height: 1.65; color: var(--navy-soft); text-wrap: pretty; }
+.testimonial blockquote p + p { margin-top: 0.8em; }
+.testimonial figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--hair); }
+.testimonial figcaption b { font-size: 0.95rem; color: var(--navy); }
+.testimonial figcaption span { font-size: 0.8rem; color: var(--navy-muted); }
+
 /* ---------- Professor ---------- */
 /* Studio cut-out standing on a navy stage, with the gold ring behind the shoulders */
 .professor__media { position: relative; }
@@ -285,8 +299,8 @@ ul.monthly { position: relative; isolation: isolate; display: flex; flex-wrap: w
 .monthly small { font-weight: 500; color: var(--on-navy-muted); }
 .plan { position: relative; isolation: isolate; display: flex; flex-direction: column; gap: 12px; padding: 36px 34px 30px; border-radius: var(--radius-lg); background: var(--white); border: 1px solid var(--gray); box-shadow: var(--shadow-card); }
 .plan__name { font: 400 2.1rem/1 var(--font-display); color: var(--navy); }
-.plan__period { display: flex; gap: 0.5em; align-items: center; font-size: 0.875rem; color: var(--navy-muted); }
-.plan__period .icon { color: var(--gold-ink); }
+.plan__period { display: flex; gap: 0.5em; align-items: flex-start; font-size: 0.875rem; color: var(--navy-muted); }
+.plan__period .icon { flex: none; margin-top: 0.15em; color: var(--gold-ink); }
 .plan__price { display: flex; align-items: baseline; gap: 0.2em; color: var(--navy); margin-top: 8px; }
 .plan__price b { font: 400 3.6rem/1 var(--font-display); letter-spacing: -0.02em; }
 .plan__price span { font-size: 0.95rem; font-weight: 700; color: var(--navy-muted); }

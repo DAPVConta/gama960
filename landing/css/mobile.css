@@ -212,6 +212,17 @@ ul.stats { grid-template-columns: 1fr 1fr; padding: 6px; border-radius: 22px; bo
 .proof__quote blockquote p { font-size: 1.35rem; }
 .proof__panel .fine { padding-top: 18px; }
 
+/* ---------- Testimonials: swipeable strip, the next card peeking in ---------- */
+.testimonials__list {
+  display: flex; align-items: stretch; gap: 14px;
+  margin-inline: calc(-1 * var(--gutter)); padding: 4px var(--gutter) 20px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none;
+}
+.testimonials__list::-webkit-scrollbar { display: none; }
+.testimonials__list > li { flex: 0 0 min(86%, 380px); scroll-snap-align: start; }
+.testimonial { padding: 22px 20px 20px; border-radius: 22px; }
+.testimonial__result span { font-size: 2.2rem; }
+
 /* ---------- Professor ---------- */
 .professor__grid { display: flex; flex-direction: column; gap: 26px; }
 .professor__media { margin: 0 8px 12px 0; }
